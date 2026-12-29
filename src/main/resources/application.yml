@@ -1,0 +1,7 @@
+spring:
+  datasource:
+    url: "${DB_URL:jdbc:postgresql://localhost:5432/transfers}"
+    username: "${DB_USER:postgres}"
+    password: "${DB_PASSWORD:postgres}"
+  liquibase:
+    change-log: classpath:db/changelog/master.yaml
